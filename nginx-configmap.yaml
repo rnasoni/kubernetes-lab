@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: nginx-index
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html>
+    <head><title>Lab Kubernetes</title></head>
+    <body>
+      <h1>Ciao dal lab Kubernetes di Riccardo - versione 2</h1>
+      <p>Questa pagina viene da una ConfigMap, non dall'immagine nginx.</p>
+    </body>
+    </html>
